@@ -1,0 +1,15 @@
+case_00_control              exit=0   Numerical dispersion analysis [main_grid]: lossy, dispersive or anisotropic materials: numerical phase-error estimate unavailable.
+case_01_neg_conductivity     exit=1   ValueError: #material: {'er': 7.0, 'se': -0.001, 'mr': 1.0, 'sm': 0.0, 'id': 'limestone'} requires a non-negative value for electric conductivity.
+case_02_zero_mu_r            exit=1   ValueError: #material: {'er': 7.0, 'se': 0.001, 'mr': 0.0, 'sm': 0.0, 'id': 'limestone'} requires a finite value of one or greater for magnetic permeability.
+case_03_freq_zero            exit=1   ValueError: #waveform: {'wave_type': 'ricker', 'amp': 1.0, 'freq': 0.0, 'id': 'my_pulse'} requires a finite excitation frequency greater than zero.
+case_04_freq_negative        exit=1   ValueError: #waveform: {'wave_type': 'ricker', 'amp': 1.0, 'freq': -1000000000.0, 'id': 'my_pulse'} requires a finite excitation frequency greater than zero.
+case_05_amp_zero             exit=0   <no error or warning>
+case_06_window_tiny          exit=0   <no error or warning>
+case_07_window_zero          exit=1   ValueError: #time_window: 0 iterations must be a positive integer
+case_08_dipole_in_pml        exit=0   Numerical dispersion analysis [main_grid]: lossy, dispersive or anisotropic materials: numerical phase-error estimate unavailable.
+case_09_rx_bad_output        exit=1   ValueError: #rx: {'p1': (0.3, 0.4, inf), 'id': 'myrx', 'outputs': ['Ez', 'Qq']} contains an output type that is not allowable. Allowable outputs in current context are ['Ex', 'Ey', 'Ez', 'Hx', 'Hy', '
+case_10_cyl_radius_zero      exit=1   ValueError: #cylinder: 0.25 0.2 0.0 0.25 0.2 inf 0.0 free_space the radius 0 should be a positive value.
+case_11_duplicate_material   exit=1   ValueError: #material: {'er': 9.0, 'se': 0.01, 'mr': 1.0, 'sm': 0.0, 'id': 'limestone'} with ID limestone already exists
+case_12_unknown_waveform     exit=1   ValueError: #waveform: {'wave_type': 'notawave', 'amp': 1.0, 'freq': 1000000000.0, 'id': 'my_pulse'} must have one of the following types gaussian,gauspulse,gaussiandot,gaussiandotnorm,gaussiandotdot,
+case_13_undefined_material   exit=1   ValueError: #box: {'p1': (0.0, 0.0, 0.0), 'p2': (0.5, 0.35, inf), 'material_id': 'granite', 'tag': None} material(s) ['granite'] do not exist
+case_14_soil_fractions       exit=1   ValueError: #soil_peplinski: {'sand_fraction': 0.8, 'clay_fraction': 0.5, 'bulk_density': 2.0, 'sand_density': 2.66, 'water_fraction_lower': 0.001, 'water_fraction_upper': 0.25, 'id': 'mysoil'} requir

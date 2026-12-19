@@ -1,0 +1,5 @@
+#title: Receiver outside the domain
+#domain: 0.1 0.1 inf
+#dx_dy_dz: 0.005 0.005 0.005
+#time_window: 1e-9
+#rx: 0.2 0.05 inf

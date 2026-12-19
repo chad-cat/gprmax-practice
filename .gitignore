@@ -1,0 +1,4 @@
+*.h5
+*.vtkhdf
+*.log
+__pycache__/

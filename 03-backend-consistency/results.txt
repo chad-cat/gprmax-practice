@@ -1,0 +1,33 @@
+== simple  CPU    single
+== simple  OpenCL single
+== simple  CPU    double
+== simple  OpenCL double
+== lossy  CPU    single
+== lossy  OpenCL single
+== lossy  CPU    double
+== lossy  OpenCL double
+model      precision component    max |cpu|     max diff     relative
+simple     single    Ex          0.0000e+00   0.0000e+00   n/a (zero)
+simple     single    Ey          0.0000e+00   0.0000e+00   n/a (zero)
+simple     single    Ez          1.2098e+03   3.3264e-03    2.750e-06
+simple     single    Hx          4.1255e+00   5.7817e-06    1.401e-06
+simple     single    Hy          6.3504e+00   1.3649e-05    2.149e-06
+simple     single    Hz          0.0000e+00   0.0000e+00   n/a (zero)
+simple     double    Ex          0.0000e+00   0.0000e+00   n/a (zero)
+simple     double    Ey          0.0000e+00   0.0000e+00   n/a (zero)
+simple     double    Ez          1.2098e+03   2.9559e-12    2.443e-15
+simple     double    Hx          4.1255e+00   7.7161e-15    1.870e-15
+simple     double    Hy          6.3504e+00   1.3711e-14    2.159e-15
+simple     double    Hz          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      single    Ex          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      single    Ey          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      single    Ez          1.1874e+03   3.8452e-03    3.238e-06
+lossy      single    Hx          4.0482e+00   6.0201e-06    1.487e-06
+lossy      single    Hy          6.2268e+00   1.2636e-05    2.029e-06
+lossy      single    Hz          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      double    Ex          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      double    Ey          0.0000e+00   0.0000e+00   n/a (zero)
+lossy      double    Ez          1.1874e+03   4.0359e-12    3.399e-15
+lossy      double    Hx          4.0482e+00   6.6613e-15    1.645e-15
+lossy      double    Hy          6.2268e+00   1.7319e-14    2.781e-15
+lossy      double    Hz          0.0000e+00   0.0000e+00   n/a (zero)

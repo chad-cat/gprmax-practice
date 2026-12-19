@@ -1,0 +1,16 @@
+#title: Air-filled cavity in limestone
+#domain_mode: TM
+#domain: 2.0 1.8 inf
+#dx_dy_dz: 0.005 0.005 0.005
+#time_window: 30e-9
+
+#material: 7 0.001 1 0 limestone
+
+#waveform: ricker 1 400e6 my_pulse
+#hertzian_dipole: z 0.95 1.50 inf my_pulse
+#rx: 1.05 1.50 inf
+
+#box: 0 0 0 2.0 1.5 inf limestone
+#cylinder: 1.0 0.5 0 1.0 0.5 inf 0.10 free_space
+
+#geometry_view: 0 0 0 2.0 1.8 inf 0.005 0.005 0.005 cavity_geometry n
