@@ -1,4 +1,3 @@
-cat > ~/gprmax-practice/README.md <<'EOF'
 # gprMax practice
 
 My experiments while learning [gprMax](https://github.com/gprMax/gprMax), open-source
